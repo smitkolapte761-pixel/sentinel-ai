@@ -1,0 +1,31 @@
+{
+  "best_model": "cnn_lstm",
+  "results": {
+    "adaboost": {
+      "val_acc": 0.49921259842519683,
+      "test_acc": 0.48766404199475066,
+      "time": 25.38580632209778
+    },
+    "cnn_lstm": {
+      "val_acc": 1.0,
+      "test_acc": 0.9989501237869263,
+      "time": 35.81165790557861
+    }
+  },
+  "label_map": {
+    "0": "normal",
+    "1": "cpu_spike",
+    "2": "memory_leak",
+    "3": "disk_fill",
+    "4": "network_surge"
+  },
+  "feature_names": [
+    "cpu",
+    "memory",
+    "disk",
+    "network",
+    "requests_per_second",
+    "error_rate"
+  ],
+  "saved_at": "2026-09-01 15:06:24"
+}
